@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>The LARP Studio | Official Corporate & Product Portfolio</title>
   <meta name="description" content="PT THE LARP STUDIO is an independent Indonesian software studio engineering high-performance mobile applications, creative tools, and local-first utilities." />
-  <meta name="keywords" content="The LARP Studio, PT THE LARP STUDIO, Mobile App Developer, Software Studio, Creative Tools, StickerCapture, AeroDrop, KinoCam, Software Publisher" />
+  <meta name="keywords" content="The LARP Studio, PT THE LARP STUDIO, Software Studio, Software Publishing, Mobile Applications, Digital Utilities, Indonesia Software Publisher" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -292,9 +292,12 @@
     /* Portfolio Grid */
     .products-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 28px;
       margin-bottom: 120px;
+    }
+    @media (max-width: 780px) {
+      .products-grid { grid-template-columns: 1fr; }
     }
     .product-card {
       background: var(--card-bg);
@@ -319,13 +322,17 @@
       align-items: flex-start;
       margin-bottom: 24px;
     }
-    .app-icon-img {
-      width: 72px;
-      height: 72px;
-      border-radius: 18px;
-      object-fit: cover;
-      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
-      border: 1px solid rgba(255, 255, 255, 0.1);
+    .pillar-icon-box {
+      width: 64px;
+      height: 64px;
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, rgba(99, 102, 241, 0.2), rgba(6, 182, 212, 0.14));
+      border: 1px solid rgba(99, 102, 241, 0.35);
+      color: var(--primary-light);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.28);
     }
     .status-tag {
       font-size: 0.72rem;
@@ -552,7 +559,7 @@
           </div>
         </a>
         <nav class="nav-links">
-          <a href="#products">Portfolio</a>
+          <a href="#products">Capabilities</a>
           <a href="#engineering">Engineering</a>
           <a href="#corporate">Corporate & Compliance</a>
           <a href="#contact" class="btn-contact">Contact Us</a>
@@ -572,15 +579,15 @@
       <p>We build purpose-driven mobile utilities, creative engines, and frictionless local-first tools designed to delight millions of global users.</p>
       
       <div class="hero-actions">
-        <a href="#products" class="btn-primary">View App Portfolio</a>
+        <a href="#products" class="btn-primary">Explore R&amp;D Pillars</a>
         <a href="#corporate" class="btn-secondary">Corporate Governance</a>
       </div>
 
       <!-- Live Stats -->
       <div class="stats-bar">
         <div class="stat-item">
-          <div class="stat-number">6+</div>
-          <div class="stat-label">Active Studio Projects</div>
+          <div class="stat-number">4</div>
+          <div class="stat-label">Core R&amp;D Software Pillars</div>
         </div>
         <div class="stat-item">
           <div class="stat-number">100%</div>
@@ -597,135 +604,112 @@
       </div>
     </section>
 
-    <!-- Products / Apps Portfolio Section -->
+    <!-- Product Divisions / R&D Focus Areas -->
     <section id="products" class="container">
       <div class="section-header">
-        <div class="section-eyebrow">Upcoming Launch Pipeline</div>
-        <h2 class="section-title">Studio App Portfolio (Pre-Launch)</h2>
-        <p class="section-subtitle">Every application is handcrafted from scratch with dedicated custom codebases, currently undergoing internal QA and staging ahead of our official App Store &amp; Google Play debut.</p>
+        <div class="section-eyebrow">Corporate Product Divisions</div>
+        <h2 class="section-title">Software Engineering &amp; R&amp;D Focus</h2>
+        <p class="section-subtitle">PT THE LARP STUDIO designs, engineers, and publishes original consumer software across four core technical verticals, currently in internal research and pre-launch staging.</p>
       </div>
 
       <div class="products-grid">
-        <!-- 1. StickerCapture -->
+        <!-- 1. Creative Imaging -->
         <div class="product-card">
           <div class="card-top">
-            <img src="assets/stickercapture.png" alt="StickerCapture Icon" class="app-icon-img" />
-            <span class="status-tag active">Pre-Launch • QA Ready</span>
+            <div class="pillar-icon-box" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9"/>
+                <circle cx="12" cy="12" r="3"/>
+                <path d="M12 3v4M21 12h-4M12 21v-4M3 12h4"/>
+              </svg>
+            </div>
+            <span class="status-tag active">Pre-Launch R&amp;D</span>
           </div>
-          <h3>StickerCapture</h3>
-          <p>Instant animated sticker creator and frame-accurate video capture studio. Effortlessly transform short video loops and live screen interactions into high-fidelity animated sticker packs for WhatsApp and Telegram.</p>
+          <h3>Creative Imaging &amp; Optical Pipelines</h3>
+          <p>Next-generation mobile photography and GPU-accelerated shader architectures engineered for real-time color grading, film emulation, and low-latency camera rendering.</p>
           <ul class="feature-list">
-            <li>Sub-second frame decimation & transparency clipping</li>
-            <li>Direct WebP animation compression engine</li>
-            <li>Zero cloud upload — 100% private on-device generation</li>
+            <li>Hardware-accelerated optical shader pipelines</li>
+            <li>Color-accurate real-time viewfinder processing</li>
+            <li>Zero cloud dependency &mdash; private on-device rendering</li>
           </ul>
           <div class="tags">
-            <span class="tag">Native Architecture</span>
-            <span class="tag">Hardware Codec</span>
-            <span class="tag">Modern UI</span>
-            <span class="tag">Utilities</span>
+            <span class="tag">Computer Graphics</span>
+            <span class="tag">GPU Shaders</span>
+            <span class="tag">Imaging</span>
           </div>
         </div>
 
-        <!-- 2. KinoCam -->
+        <!-- 2. On-Device Media Utilities -->
         <div class="product-card">
           <div class="card-top">
-            <img src="assets/kinocam.png" alt="KinoCam Icon" class="app-icon-img" />
-            <span class="status-tag active">Pre-Launch • Featured</span>
+            <div class="pillar-icon-box" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="16" rx="3"/>
+                <path d="M9 9l6 3-6 3V9z"/>
+              </svg>
+            </div>
+            <span class="status-tag active">Internal Staging</span>
           </div>
-          <h3>KinoCam</h3>
-          <p>Vintage 35mm optical film simulation camera. Delivers authentic film grain science, light leak simulations, and chromatic halation mimicking legendary analog cameras directly in your viewfinder.</p>
+          <h3>On-Device Media &amp; Motion Utilities</h3>
+          <p>Lightweight creative tools for frame-accurate media processing, visual capture, and compact asset encoding designed to run smoothly across consumer devices.</p>
           <ul class="feature-list">
-            <li>Hardware-accelerated optical shaders</li>
-            <li>Authentic color grading for CCD & 35mm emulsions</li>
-            <li>Real-time live viewfinder filter simulation</li>
+            <li>Sub-second frame extraction &amp; alpha compositing</li>
+            <li>High-efficiency local media compression codecs</li>
+            <li>Strict privacy-first offline execution model</li>
           </ul>
           <div class="tags">
-            <span class="tag">OpenGL ES</span>
-            <span class="tag">Optics Engine</span>
-            <span class="tag">Photography</span>
-            <span class="tag">Creative</span>
+            <span class="tag">Media Codecs</span>
+            <span class="tag">Creative Tools</span>
+            <span class="tag">On-Device</span>
           </div>
         </div>
 
-        <!-- 3. AeroDrop -->
+        <!-- 3. Local-First Productivity -->
         <div class="product-card">
           <div class="card-top">
-            <img src="assets/aerodrop.png" alt="AeroDrop Icon" class="app-icon-img" />
+            <div class="pillar-icon-box" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2L4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3z"/>
+                <path d="M9 12l2 2 4-4"/>
+              </svg>
+            </div>
             <span class="status-tag">In Development</span>
           </div>
-          <h3>AeroDrop</h3>
-          <p>Zero-internet high-speed local peer-to-peer file transfer engine. Move gigabytes of media, archives, and documents across local devices at peak Wi-Fi bandwidth with zero mobile data usage.</p>
+          <h3>Local-First Productivity Suites</h3>
+          <p>Distraction-free personal workflow utilities, encrypted local storage vaults, and fast full-text indexing systems built for everyday reliability without forced cloud accounts.</p>
           <ul class="feature-list">
-            <li>Local Wi-Fi Direct socket pipeline discovery</li>
-            <li>Symmetric AES-256 peer-to-peer data encryption</li>
-            <li>Clean ad-free transfer dashboard</li>
+            <li>Instant cold-start architecture (&lt; 200ms)</li>
+            <li>Encrypted local persistence &amp; structured export</li>
+            <li>Clean, accessible modern user interfaces</li>
           </ul>
           <div class="tags">
-            <span class="tag">Wi-Fi Direct</span>
-            <span class="tag">Socket I/O</span>
-            <span class="tag">Networking</span>
-            <span class="tag">Tools</span>
-          </div>
-        </div>
-
-        <!-- 4. Voiz -->
-        <div class="product-card">
-          <div class="card-top">
-            <img src="assets/voiz.png" alt="Voiz App Icon" class="app-icon-img" />
-            <span class="status-tag">Pre-Launch • Beta</span>
-          </div>
-          <h3>Voiz AI Voice Effects</h3>
-          <p>Real-time digital signal processing audio modifier and voice effects synthesizer. Transform vocal recordings with robotic, cinematic, and ambient soundscapes with precision pitch modulation.</p>
-          <ul class="feature-list">
-            <li>Low-latency native DSP audio engine</li>
-            <li>Parametric equalization & formant shift algorithms</li>
-            <li>Instant lossless WAV and high-bitrate AAC export</li>
-          </ul>
-          <div class="tags">
-            <span class="tag">Audio DSP</span>
-            <span class="tag">Real-Time Engine</span>
-            <span class="tag">Audio & Music</span>
-          </div>
-        </div>
-
-        <!-- 5. LinkShare -->
-        <div class="product-card">
-          <div class="card-top">
-            <img src="assets/linkshare.png" alt="LinkShare Icon" class="app-icon-img" />
-            <span class="status-tag">In Development</span>
-          </div>
-          <h3>LinkShare Hub</h3>
-          <p>Centralized link management, smart bookmark categorization, and instant multi-platform routing. Organize research papers, developer docs, and inspiration boards with instant offline access.</p>
-          <ul class="feature-list">
-            <li>Local SQLite full-text search index (FTS5)</li>
-            <li>Smart URL metadata and OpenGraph scraping</li>
-            <li>One-tap export to markdown and clean JSON</li>
-          </ul>
-          <div class="tags">
-            <span class="tag">Local SQLite</span>
-            <span class="tag">FTS5 Search</span>
+            <span class="tag">Local-First</span>
+            <span class="tag">Encrypted Storage</span>
             <span class="tag">Productivity</span>
           </div>
         </div>
 
-        <!-- 6. Notiv -->
+        <!-- 4. Audio DSP & Local Connectivity -->
         <div class="product-card">
           <div class="card-top">
-            <img src="assets/notiv.png" alt="Notiv Icon" class="app-icon-img" />
+            <div class="pillar-icon-box" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 12h3l2-6 4 12 2-6h5"/>
+              </svg>
+            </div>
             <span class="status-tag">In Development</span>
           </div>
-          <h3>Notiv Smart Notes</h3>
-          <p>Distraction-free markdown notepad with intuitive checklist workflows. Engineered for rapid thought capture, developer code snippets, and structured daily action items without latency.</p>
+          <h3>Audio DSP &amp; Peer Connectivity</h3>
+          <p>Real-time digital signal processing engines and zero-internet peer-to-peer local transport protocols engineered for high-throughput, low-latency mobile experiences.</p>
           <ul class="feature-list">
-            <li>Zero lag instant cold start (&lt; 200ms)</li>
-            <li>Biometric app lock & encrypted local databases</li>
-            <li>Clean typography optimized for long reading</li>
+            <li>Low-latency native audio synthesis &amp; DSP filters</li>
+            <li>Encrypted local wireless socket transport</li>
+            <li>Zero telemetry &amp; minimal battery footprint</li>
           </ul>
           <div class="tags">
-            <span class="tag">Markdown</span>
-            <span class="tag">Encrypted Vault</span>
-            <span class="tag">Personal</span>
+            <span class="tag">Audio DSP</span>
+            <span class="tag">Local Networking</span>
+            <span class="tag">Native Core</span>
           </div>
         </div>
       </div>
@@ -837,7 +821,7 @@
         <span>The LARP Studio</span>
       </div>
       <div class="footer-links">
-        <a href="#products">Portfolio</a>
+        <a href="#products">Capabilities</a>
         <a href="#engineering">Architecture</a>
         <a href="#corporate">Corporate Details</a>
         <a href="mailto:thelarpstudio@gmail.com">Developer Inquiries</a>
